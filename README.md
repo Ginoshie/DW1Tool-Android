@@ -101,8 +101,8 @@ A live map of the screen you are on, with the items, recruits, residents and ene
 The Digi-Radar reads this from your ROM: a BIN, IMG or ISO file. A CHD file does not work here.
 
 <p align="center">
-<a name="image-android-digi-radar"><img src="images/digi-radar.png" alt="The Digi-Radar shows the player and the Digimon in File City" width="320" /></a>
-<a name="image-android-digi-map"><img src="images/digi-map.png" alt="The Digi-Map shows all screens of File City" width="320" /></a>
+<a name="image-android-digi-radar"><img src="images/digi-radar.png" alt="The Digi-Radar shows the Digimon in File City" width="320" /></a>
+<a name="image-android-digi-map"><img src="images/digi-map.png" alt="The Digi-Map shows how the screens of File City are connected" width="320" /></a>
 </p>
 
 <p align="center"><a href="#features"><img src="images/theme-back.png" alt="Back to features" /></a></p>
@@ -123,7 +123,7 @@ All evolutions of your current Digimon, with what each of them still needs. Gree
 
 The stats of your Digimon are filled in while you play, and Jijimon tells you what it will become. You can also fill in your own numbers.
 
-<p align="center"><a name="image-android-calculator"><img src="images/calculator.png" alt="The Evolution Calculator with the stats of Agumon" width="480" /></a></p>
+<p align="center"><a name="image-android-calculator"><img src="images/calculator.png" alt="The Evolution Calculator with the stats of Agumon, and Jijimon saying that it will become Greymon" width="480" /></a></p>
 
 <p align="center"><a href="#features"><img src="images/theme-back.png" alt="Back to features" /></a></p>
 
