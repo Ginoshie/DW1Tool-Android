@@ -86,7 +86,7 @@ Hold the icon of **DW1 Tool** and choose **Uninstall**. RetroArch, your saves an
 
 See the exact numbers the game does not show you, live while you play: care mistakes, hunger and poop timers, tiredness, energy and the next evolution. Don't want spoilers? Hide the evolution, blur it, or turn it into a guessing game.
 
-<p align="center"><a name="image-android-tamer-vision"><img src="images/tamer-vision.png" alt="Tamer Vision shows the profile and stats of Agumon" width="480" /></a></p>
+<p align="center"><a name="image-android-tamer-vision"><img src="images/tamer-vision.png" alt="Tamer Vision shows the profile and stats of Agumon, and that it will become Greymon" width="480" /></a></p>
 
 <p align="center"><a href="#features"><img src="images/theme-back.png" alt="Back to features" /></a></p>
 
