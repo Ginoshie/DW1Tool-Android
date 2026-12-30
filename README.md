@@ -25,16 +25,15 @@ Also available: [Windows app](https://github.com/Ginoshie/DigimonWorldNet6/blob/
 <a href="#feedback"><img src="images/theme-nav-feedback.png" alt="Feedback" /></a>&nbsp;&nbsp;
 <a href="#license"><img src="images/theme-nav-license.png" alt="License" /></a>
 
-</div>
-
 <br /><br /><a name="installation"></a>
 
 <h3 align="center"><a name="image-theme-head-installation"><img src="images/theme-head-installation.png" alt="Installation" /></a></h3>
 
-You need:
+**You need**
 
-- A handheld with two screens and Android 11 or newer. The app is made for the AYN Thor.
-- Your own ROM of Digimon World: the US version, with or without the Vice mod (2.1 or newer). The European and Japanese versions do not work.
+A handheld with two screens and Android 11 or newer. The app is made for the AYN Thor.
+
+Your own ROM of Digimon World: the US version, with or without the Vice mod (2.1 or newer). The European and Japanese versions do not work.
 
 **1.** Download [**DW1Tool-Android.apk**](https://github.com/Ginoshie/DW1Tool-Android/releases/latest/download/DW1Tool-Android.apk) on your handheld. Older versions are on the [release page](https://github.com/Ginoshie/DW1Tool-Android/releases).
 
@@ -57,10 +56,13 @@ Steps that are already done are skipped.
 
 **Good to know**
 
-- With Network Commands on, other devices on your network can control RetroArch too. Only play on a network you trust.
-- Is your RetroArch from the Play Store or another store? Then it can't be updated. Make a copy of your saves and settings, remove it, and let the app install the right version.
-- DuckStation for Android is not supported, because it does not let other apps read the game.
-- To update the app, download the newest version and install it over the old one. Your settings stay.
+With Network Commands on, other devices on your network can control RetroArch too. Only play on a network you trust.
+
+Is your RetroArch from the Play Store or another store? Then it can't be updated. Make a copy of your saves and settings, remove it, and let the app install the right version.
+
+DuckStation for Android is not supported, because it does not let other apps read the game.
+
+To update the app, download the newest version and install it over the old one. Your settings stay.
 
 <br /><br /><a name="uninstallation"></a>
 
@@ -147,13 +149,12 @@ Do you have an idea or a suggestion? Post it in the [ideas discussion](https://g
 
 © 2026 Ginoshie. All rights reserved.
 
-This project is licensed for **non-commercial use only**. You may use the application, but you may not:
-- Use it commercially
-- Modify or reuse the source code
-- Redistribute it
+This project is licensed for **non-commercial use only**. You may use the application, but you may not use it commercially, modify or reuse the source code, or redistribute it.
 
 See the [LICENSE](LICENSE) file for the full terms.
 
 <br />
 
 <p align="center"><a href="#readme-top"><img src="images/theme-back-to-top.png" alt="Back to top" /></a></p>
+
+</div>
