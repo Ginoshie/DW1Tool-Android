@@ -18,12 +18,11 @@
 
 Also available: [Windows app](https://github.com/Ginoshie/DigimonWorldNet6/blob/main/DigimonWorldNet6/Frontend.WPF/README.md) · [Website](https://github.com/Ginoshie/DigimonWorldNet6/blob/main/DigimonWorldNet6/Frontend.Web/README.md) · [All versions](https://github.com/Ginoshie/DigimonWorldNet6)
 
-<a href="#installation"><img src="images/theme-nav-installation.png" alt="Installation" /></a>&nbsp;&nbsp;
-<a href="#uninstallation"><img src="images/theme-nav-uninstallation.png" alt="Uninstallation" /></a>&nbsp;&nbsp;
-<a href="#features"><img src="images/theme-nav-features.png" alt="Features" /></a>
-
-<a href="#feedback"><img src="images/theme-nav-feedback.png" alt="Feedback" /></a>&nbsp;&nbsp;
-<a href="#license"><img src="images/theme-nav-license.png" alt="License" /></a>
+<a href="#installation"><img src="images/theme-nav-installation.png" alt="Installation" width="190" /></a>
+<a href="#uninstallation"><img src="images/theme-nav-uninstallation.png" alt="Uninstallation" width="190" /></a>
+<a href="#features"><img src="images/theme-nav-features.png" alt="Features" width="190" /></a><br />
+<a href="#feedback"><img src="images/theme-nav-feedback.png" alt="Feedback" width="190" /></a>
+<a href="#license"><img src="images/theme-nav-license.png" alt="License" width="190" /></a>
 
 <br /><br /><a name="installation"></a>
 
