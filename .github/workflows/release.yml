@@ -164,15 +164,15 @@ jobs:
               if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
             }
           }
-          # The same as for the desktop app. The discussions of all apps are together in the repository with the code.
+          # The same as for the desktop app.
           $footer = @'
 
           ## Comments and suggestions
-          Feel free to post comments about this release in the [discussion of this release](https://github.com/Ginoshie/DigimonWorldNet6/discussions/categories/general).
+          Feel free to post comments about this release in the discussion of this release.
 
           If you have any suggestions or ideas, please post them in this [ideas discussion](https://github.com/Ginoshie/DigimonWorldNet6/discussions/4)
           '@
           # The first line is the version heading; the release title already shows it.
           $body = (Get-Content $env:NOTES | Select-Object -Skip 1) -join "`n"
           Set-Content notes.md ($body.Trim() + "`n" + $footer) -Encoding utf8
-          gh release create $env:VERSION DW1Tool-Android.apk --repo $repo --target $env:GITHUB_SHA --title "DW1 Tool for Android $env:VERSION" --notes-file notes.md
+          gh release create $env:VERSION DW1Tool-Android.apk --repo $repo --target $env:GITHUB_SHA --title "DW1 Tool for Android $env:VERSION" --notes-file notes.md --discussion-category General
