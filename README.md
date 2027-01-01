@@ -34,7 +34,7 @@ A handheld with two screens and Android 11 or newer. The app is made for the AYN
 
 Your own ROM of Digimon World: the US version, with or without the Vice mod (2.1 or newer). The European and Japanese versions do not work.
 
-**1.** Download [**DW1Tool-Android.apk**](https://github.com/Ginoshie/DW1Tool-Android/releases/latest/download/DW1Tool-Android.apk) on your handheld. Older versions are on the [release page](https://github.com/Ginoshie/DW1Tool-Android/releases).
+**1.** Download [**DW1Tool-Android.apk**](https://github.com/Ginoshie/DW1Tool-Android/releases/latest/download/DW1Tool-Android.apk) on your handheld.
 
 **2.** Open the file. Android may ask if your browser can install apps. Allow this and choose **Install**.
 
@@ -61,7 +61,7 @@ Is your RetroArch from the Play Store or another store? Then it can't be updated
 
 DuckStation for Android is not supported, because it does not let other apps read the game.
 
-To update the app, download the newest version and install it over the old one. Your settings stay.
+When there is a new version, an arrow button appears at the top of the app. Tap it to update. The first time, Android asks if DW1 Tool can install apps, and Google Play Protect may scan the new version. Your settings stay.
 
 <br /><br /><a name="uninstallation"></a>
 
