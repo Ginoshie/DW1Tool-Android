@@ -47,13 +47,17 @@ Your own ROM of Digimon World: the US version, with or without the Vice mod (2.1
 | Install RetroArch | The app downloads RetroArch from its official website. This is a **beta version**, because the current stable version can't share the game with other apps. If you already have an older RetroArch, it is updated and keeps your buttons, saves and other settings. |
 | Allow file access | Android asks if RetroArch can open your files, so it can find your ROM. |
 | Turn on Network Commands | You turn on this setting in RetroArch yourself. The app tells you where to find it. |
-| Install the PlayStation core | The app lets RetroArch download the part that plays PlayStation games. |
+| Install the PlayStation core | The app lets RetroArch download the part that plays PlayStation games. You can choose **PCSX ReARMed**, which runs well on every device, or **Beetle PSX**, which is more accurate but needs a faster one. |
 
 Steps that are already done are skipped.
 
 **4.** Start the game in RetroArch like you are used to, or choose your ROM and tap **Start game** in the app. Both use your own RetroArch settings. Load your save, and the app connects within a few seconds. Enjoy! 🥳
 
 **Good to know**
+
+Beetle PSX only opens CHD files right now, because of a bug in that core on Android. With a BIN, IMG or ISO file, use PCSX ReARMed. The Digi-Radar needs one of those files too, so PCSX ReARMed is the best choice for most players.
+
+Each core keeps its own saves. To keep yours when you change the core, copy them to the folder of the other core in `RetroArch/saves`.
 
 With Network Commands on, other devices on your network can control RetroArch too. Only play on a network you trust.
 
@@ -79,6 +83,7 @@ Hold the icon of **DW1 Tool** and choose **Uninstall**. RetroArch, your saves an
 <a href="#evo-tree-helper"><img src="images/theme-tile-evo-tree-helper.png" alt="Evo Tree Helper" width="266" /></a>
 <a href="#evolution-calculator"><img src="images/theme-tile-evolution-calculator.png" alt="Evolution Calculator" width="266" /></a>
 <a href="#cheat-sheet"><img src="images/theme-tile-cheat-sheet.png" alt="Cheat Sheet" width="266" /></a>
+<a href="#training"><img src="images/theme-tile-training.png" alt="Training" width="266" /></a>
 </p>
 
 <br /><a name="tamer-vision"></a>
@@ -133,6 +138,18 @@ The stats of your Digimon are filled in while you play, and Jijimon tells you wh
 Change stats, techniques, recruited Digimon, items and more while you play. Tap the lock next to a value, so the game can't change it back. Preset buttons do the common things in one tap.
 
 <p align="center"><a name="image-android-cheat-sheet"><img src="images/cheat-sheet.png" alt="The Digimon page of the Cheat Sheet, with preset buttons and stats" width="480" /></a></p>
+
+<p align="center"><a href="#features"><img src="images/theme-back.png" alt="Back to features" /></a></p>
+
+<br /><a name="training"></a>
+
+<h4 align="center"><a name="image-theme-title-training"><img src="images/theme-title-training.png" alt="Training" /></a></h4>
+
+See what every training in the Green Gym gives your Digimon, and what its type is good at. Tap a goal to fill it in, and you see how many trainings you need and how much time, energy and food that takes.
+
+It also shows which upgrades you have, and the next move your Digimon can learn from training Brains. Everything follows your game, and the tiredness turns red when your Digimon gets too tired.
+
+<p align="center"><a name="image-android-training"><img src="images/training.png" alt="The Training page with the stats and goals of Agumon, and the trainings it needs" width="480" /></a></p>
 
 <p align="center"><a href="#features"><img src="images/theme-back.png" alt="Back to features" /></a></p>
 
