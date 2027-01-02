@@ -1,4 +1,4 @@
-name: Android CD
+name: Thor CD
 
 # Start it by hand from the Actions tab. The code is in Ginoshie/DigimonWorldNet6: this builds its main branch and releases the version in
 # Frontend.Android.csproj here, so the releases of Android and Windows each have their own list. The release creates the tag "<version>".
@@ -65,7 +65,7 @@ jobs:
           KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           if (-not $env:KEYSTORE -or -not $env:KEYSTORE_PASSWORD) {
-            throw "Add the repository secrets ANDROID_KEYSTORE and ANDROID_KEYSTORE_PASSWORD. See 'Android app' in DigimonWorldNet6/RELEASE.md of $env:SOURCE."
+            throw "Add the repository secrets ANDROID_KEYSTORE and ANDROID_KEYSTORE_PASSWORD. See 'DW1 Tool for Thor' in DigimonWorldNet6/RELEASE.md of $env:SOURCE."
           }
 
       - uses: actions/checkout@v7
@@ -175,4 +175,4 @@ jobs:
           # The first line is the version heading; the release title already shows it.
           $body = (Get-Content $env:NOTES | Select-Object -Skip 1) -join "`n"
           Set-Content notes.md ($body.Trim() + "`n" + $footer) -Encoding utf8
-          gh release create $env:VERSION DW1Tool-Android.apk --repo $repo --target $env:GITHUB_SHA --title "DW1 Tool for Android $env:VERSION" --notes-file notes.md --discussion-category General
+          gh release create $env:VERSION DW1Tool-Android.apk --repo $repo --target $env:GITHUB_SHA --title "DW1 Tool for Thor $env:VERSION" --notes-file notes.md --discussion-category General
